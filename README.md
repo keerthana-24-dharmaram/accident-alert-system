@@ -11,9 +11,9 @@ notebook and documentation are in the project folder `AccidentAlertSystem/`.
 
 | App | Login |
 |---|---|
-| Admin console | `admin` / `admin123` |
-| Alert app – police | `police1` / `police123` |
-| Alert app – hospital | `hospital1` / `hospital123` |
+| Admin console | `admin` / `SAKE_4EVER` |
+| Alert app – police | `police1` / `SAKE_4EVER` |
+| Alert app – hospital | `hospital1` / `SAKE_4EVER` |
 
 **Free-plan notes:** 512 MB RAM is too small for PyTorch, so this deployment runs the motion-only model
 (camera-held-out CV ROC-AUC 0.76). The full YOLOv8 + Random Forest model (0.80) runs in the Colab notebook.
